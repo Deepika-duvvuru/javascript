@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>positions</title>
+    <style>
+        body{
+            height: 3000px;
+        }
+        div{
+            margin-bottom: 10px;
+        }
+        .static{
+            background-color: aqua;
+            height: 30px;
+            position: static;
+            top:20px;
+        }
+        .absolute{
+            background-color: aquamarine;
+             height: 30px;
+             position: absolute;
+            top:300px;
+            z-index: 4;
+            
+        }
+        .relative{
+            background-color: chocolate;
+             height: 30px;
+             position:relative;
+             top:250px;
+             z-index: 6;
+           
+        }
+        .fixed{
+            background-color: cadetblue;
+             height: 30px;
+             position: fixed;
+             top:300px;
+             z-index: 5;
+        }
+        .sticky{
+            background-color: crimson;
+             height: 30px;
+             position: sticky;
+             top:20px;
+        }
+    </style>
+</head>
+<body>
+    <!--
+    static:default
+    absolute:3 conditions satisfy
+    relative:1 co not satisfy 2,3 satisfy
+    fixed:1,2 con sati 3 not sati
+    sticky:1 not satisfy 2 browser
+    conditions:
+    element is converded into block level element to inline element:
+  checks  it is supports browser viwe port and current viwe port:
+  t is follows page flow or not:
+    -->
+   <div class="static">position:static</div>
+   <div class="absolute">position:absolute</div>
+   <div class="relative">position:relative</div>
+   <div class="fixed">position:fixed</div>
+   <div class="sticky">position:sticky</div>
+ 
+</body>
+</html>

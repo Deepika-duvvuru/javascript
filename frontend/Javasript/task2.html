@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+        <!-- Assignment 1: Check Positive, Negative or Zero
+Task:
+● Input a number n
+● Output:
+○ "Positive" if n > 0
+○ "Negative" if n < 0
+○ "Zero" if n == 0 -->
+    <script>
+let num = 10;
+if(num > 0){
+    console.log("positive");
+}else if(num<0){
+    console.log("negitive");
+}else{
+    console.log("zero");
+}
+    </script>
+    <!-- 📝 Assignment 2: Find the Greatest of Three Numbers
+Task:
+● Input: a = 45, b = 78, c = 12
+● Output: "b is greatest" (in this case) -->
+<script>
+let a =45;
+let b =78;
+let c =12;
+if(a > b && a > c){
+    console.log("a is greatest");
+}else if(b > c && b > a){
+    console.log("b is greatest");
+}else{
+    console.log("c is greatest");
+}
+</script>
+<!-- 📝 Assignment 3: Even or Odd Number
+Task:
+● Input a number
+● Output: "Even" or "Odd" -->
+<script>
+let number=17;
+let even=(num%2==0)?"even":"odd";
+console.log(even);
+
+</script>
+<!-- 📝 Assignment 4: Grade Calculator
+Task:
+● Input: marks
+● Output based on marks:
+○ 90+ → "A"
+○ 80-89 → "B"
+○ 70-79 → "C"
+○ 60-69 → "D"
+○ <60 → "Fail" -->
+<script>
+let mar=65;
+if (mar>90){
+    console.log("A");
+}else if(mar>80 && mar<=89){
+    console.log("B");
+}else if(mar>=70 && mar<=79){
+console.log("C");
+
+} else if(mar>=60){
+    console.log("D");
+    
+}else{
+    console.log("Fail");
+    
+}
+
+</script>
+<!-- 📝 Assignment 5: Voting Eligibility Checker
+Task:
+● Input: age
+● Output: "Eligible" if age ≥ 18, else "Not eligible" -->
+<script>
+let age=18;
+if(age>=18){
+    console.log("Eligible");
+}
+else{
+    console.log("Not Eligible"); 
+}
+</script>
+<!-- 📝 Assignment 6: Day Name Using switch-case
+Task:
+● Input: a number 1-7
+● Output: Day of the week (1 → Sunday, 2 → Monday, ...) -->
+<script>
+let day=6;
+switch(day){
+    case"1":
+    console.log('Sunday');
+    break;
+    case"2":
+    console.log('Monday');
+    break;
+    case"3":
+    console.log('Tuesday');
+    break;
+    case"4":
+    console.log('Wensday');
+    break;
+    case"5":
+    console.log('Thrusday');
+    break;
+    case"6":
+    console.log('Friday');
+    break;
+    case"7":
+     console.log('Saturday');
+     break;
+     default:
+        console.log("Your entered number is invalid");
+        break;
+}
+</script>
+<!-- 📝 Assignment 7: Login Validator
+Task:
+Input:
+let username = "admin";
+let password = "1234";
+●
+● Check if both are correct → print "Login Successful"
+● Else → "Invalid Credentials" -->
+<script>
+let username = "admin";
+let password ="1234";
+if(username === "admin" && password === "1234"){
+    console.log("Login Failed");
+    
+}
+</script>
+<!-- 📝 Assignment 8: Traffic Signal Response
+Task:
+● Input: "red", "yellow", or "green"
+● Output:
+○ Red → Stop
+○ Yellow → Wait
+○ Green → Go
+○ Any other → Invalid input -->
+<script>
+let input="red";
+switch(input){
+    case"red":
+    console.log("Stop");
+    break;
+    case "yellow":
+    console.log("Wait");
+    break;
+    case"green":
+    console.log("Go");
+    break;
+    default:
+    console.log("Invalid input");
+    break; 
+    
+}
+</script>
+<!-- 📝 Assignment 9: Check Leap Year
+Task:
+● Input: year
+● If year is divisible by 4 and (not divisible by 100 unless divisible by 400), it's a
+leap year -->
+<script>
+let year=2000;
+if ((year%4 === 0 && year%100 !==0)|| year%400==0){
+    console.log("Its a leap year");
+}else{
+    console.log("its not a leap year");
+    
+}
+</script>
+<!-- 📝 Assignment 10: Calculator Using switch-case
+Task:
+Input:
+ a = 10, b = 5
+ operator = "+"
+Output:
+ Result = 15
+● Support: +, -, *, /, % -->
+<script>
+let d =10;
+let e = 5;
+let operator = prompt("Enter a operator(+,-,*,/)");
+let result;
+switch (operator){
+    case"+":
+    result=d+e;
+    break;
+    case"-":
+    result=d-e;
+    break;
+    case"*":
+    result=d*e;
+    break;
+    case"/":
+    result=d/e;
+    break;
+    default:
+        result="Invalid operator";
+        break;
+
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+body{
+    background-color: blue;
+}
+.Deepika{
+    width: 1450px;
+    display: flex;
+    flex-wrap: wrap;
+    /* justify-content:space-betweeen; */
+}
+.box{
+    width: 350px;
+    height: 385px;
+    border:1px solid color red ;
+    background-color: blueviolet;
+    border-bottom-right-radius: 15px;
+    border-bottom-left-radius: 15px;
+background-image: url("https://tse4.mm.bing.net/th?id=OIP.Jkr2YUCpBVwuZ80aBIbT1AHaEK&pid=Api&P=0&h=180.jpg");
+background-size:contain;
+background-repeat:no-repeat;
+margin-right: 10px;
+border-top-left-radius:15px;
+border-bottom-right-radius: 15px;
+margin-bottom: 10px;
+}
+button{
+    border:1px solid violet;
+    color: brown;
+}
+/*img{
+width:400px;
+height:200px;
+}*/
+#Amma{
+    position: relative;
+    width: 350px;
+    top: 230px;
+    left: 3px;
+}
+.box1{
+    position: relative;
+    top: 230px;
+    left: 80px;
+}
+.box2{
+    position: relative;
+    top: 230px;
+    left: 81px;
+}
+.Nana{
+    background-image:url("https://tse1.mm.bing.net/th?id=OIP.V4wA_t2z1VXgqiuTegP7CgHaEK&pid=Api&P=0&h=180.jpg");
+}
+.Navaneetha{
+    background-image: url("https://tse1.mm.bing.net/th?id=OIP.Kzt6zVQ286f3-OCMlp7qggHaEK&pid=Api&P=0&h=180.jpg");
+}
+.Gagan{
+    background-image:url("http://eskipaper.com/images/high-resolution-photos-1.jpg");
+}
+.Ghanvika{
+    background-image: url("https://tse2.mm.bing.net/th?id=OIP.36QKk746Yv-0DUvM3SCdigHaEK&pid=Api&P=0&h=180.jpg");
+}
+.Nirmala{
+    background-image: url("http://www.baltana.com/files/wallpapers-2/Beautiful-Flower-Images-07635.jpg");
+}
+.Vikas{
+    background-image: url("https://tse1.mm.bing.net/th?id=OIP.5A8x0i-iiMbly_dpuq9FigHaE8&pid=Api&P=0&h=180.jpg");
+}
+.style{
+   background-image: url("https://www.popphoto.com/uploads/2022/09/23/Jeff-03-scaled.jpg"); 
+}
+.b1{
+background-image: url("https://tse4.mm.bing.net/th?id=OIP.rwitb-7850efID1oT5VYGQHaD7&pid=Api&P=0&h=180.jpg");
+}
+.b2{
+    background-image: url("https://tse2.mm.bing.net/th?id=OIP.P-GVqGdOqqVMWKrOG6OWawHaEK&pid=Api&P=0&h=180.jpg");
+    position:relative ;
+    left:400px;
+}

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- ● Declare two numbers: a = 15, b = 4
+● Perform and print:
+○ Addition
+○ Subtraction
+○ Multiplication
+○ Division
+○ Modulus
+○ Exponentiation -->
+
+    <script>
+    let a = 15
+  let b = 4
+   console.log("1.Addition:" +(a+b));
+   console.log("2.Subtraction:"+(a-b));
+   console.log("3.multiplication:"+(a*b));
+   console.log("4.division:"+(a/b));
+   console.log("5.modulus:"+(a%b));
+   console.log("6.exponentiation:"+(a**b));
+     </script>
+
+     <!-- ● Start with let score = 10
+● Use compound assignment operators to:
+○ Add 5
+○ Multiply by 2
+○ Subtract 3
+● Print the final score after each step -->
+<script>
+let score= 10;
+score+=5;
+score*=2;
+score-=3;
+console.log(score);
+</script>
+<!-- Assignment 3: Age Comparison
+Task:
+● Given: myAge = 25, yourAge = 30
+● Print:
+○ Who is older?
+○ Is the age equal? -->
+  <script>
+    let myAge = 25;
+    let yourAge = 30;
+    if(myAge > yourAge){
+   console.log("myAge is older then yourAge")
+    }else if
+        (yourAge>myAge){
+            console.log("yourAge is older then myAge")
+        }
+        else{
+            console.log("both the ages are equal")
+        }
+    
+</script>
+<!-- Assignment 4: Type Coercion Check
+Task:
+● Evaluate and explain the following expressions:
+○ 5 == "5"
+○ 5 === "5"
+○ null == undefined
+○ null === undefined
+✅ Goal: Understand loose vs strict equality (== vs ===) -->
+<script>
+let A = 5;
+let B =" 5";
+console.log(A==B);
+console.log( typeof (A)===typeof (B));
+console.log(null == undefined);
+console.log(null === undefined);
+</script>
+<!-- Assignment 5: Logical Operator Tester
+Task:
+● Let isStudent = true, hasID = false
+● Use &&, ||, ! to:
+○ Check if student and has ID
+○ Check if student or has ID
+○ Check if NOT student -->
+<script>
+let isStudent = true;
+ let hasID = false;
+console.log(isStudent&&hasID);
+console.log(isStudent||hasID);
+console.log(!isStudent);
+</script>
+<!-- Assignment 6: Voting Eligibility Checker (Ternary)
+Task:
+● Let age = 17
+● Use ternary operator to check:
+"Eligible" or "Not Eligible" for voting -->
+<script>
+    let age = 17;
+    let result = (age > 30)? "Eligible":"Not Eligible";
+    console.log(result);
+</script>
+<!-- Assignment 7: Operator Precedence Practice
+Task:
+Evaluate and explain these:
+let result1 = 10 + 5 * 2; // ?
+let result2 = (10 + 5) * 2; // ?
+let result3 = 100 / 2 ** 2; // ?
+✅ Goal: Understand precedence of *, /, +, ** -->
+<script>
+    let result1 = 10+5*2;
+    let result2 = (10+5)*2;
+    let result3 = 100/2**2;
+    console.log(result1);
+    console.log(result2);
+    console.log(result3);
+</script>
+<!-- Assignment 8: Discount Price Calculator
+Task:
+● Original price: price = 1000
+● Discount: 15%
+● Calculate the final price using arithmetic operators -->
+<script>
+let price=1000;
+let discount= 1000*(15/100);
+let final =price-discount;
+console.log("final discount is" + final)
+</script>
+<!-- Assignment 9: Login Condition Checker
+Task:
+● Let username = "admin", password = "1234"
+● Write a condition using && and ===:
+○ If both match, print "Login Successful"
+○ Else print "Login Failed" -->
+<script>
+let username = "admin"
+let password="1234"
+if (username==="admin" && password==="1234"){
+}else{
+    ("login failed")
+}
+</script>
+<!-- 📝 Assignment 10: Odd or Even without If-Else
+Task:
+● Let num = 10
+● Use ternary to print:
+○ "Even" if divisible by 2
+○ "Odd" otherwise -->
+<script>
+let num = 10;
+let even = (num%2==0)?"even":"odd";
+console.log(even)
+
+</script>
+</body>
+</html>

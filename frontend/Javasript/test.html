@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding challenge</title>
+</head>
+<body>
+    <!-- Problem:
+Write a function sumOfDigits(num) that returns the sum of all digits in a given
+number.
+Constraints:
+● 0 <= num <= 1000000
+● No built-in string methods like .split() allowed.
+Input:
+sumOfDigits(1234)
+Expected Output:
+10 -->
+    <script>
+    function sumOfDigits(num){
+    let sum=0;
+    while (num>0){
+        sum+=num%10;//last digit
+        num=(num/10) | 0;//truncate the decimal part
+    }
+    return sum;
+}
+let results=sumOfDigits(12345)
+console.log (results);
+    </script>
+
+<!-- Problem:
+Write a function isPrime(num) that returns true if the number is prime and false
+otherwise.
+Constraints:
+● 2 <= num <= 10^6
+Input:
+isPrime(7)
+Expected Output:
+true -->
+<script>
+function isPrime(num){
+    for(let i=2;i<num;i++){
+        if (num%1===0){
+    }
+   if (num%1===0)
+    return false;
+   }
+   return true;
+}
+let primenum=isPrime(9);
+console.log(primenum);
+
+</script>
+
+<!-- Problem:
+Write a function calculator(a, b, operation) where operation is a callback
+that performs addition, subtraction, etc.
+Constraints:
+● a, b are integers between -1000 and 1000
+Input:
+calculator(4, 5, function(x, y) { return x + y; });
+Expected Output:
+9 -->
+<script>
+function calculator(a, b, operation){
+ return operation(a,b);
+}
+   
+console.log(calculator(4, 5, function(x, y) { return x + y; }));
+
+
+</script>
+<!-- Problem:
+Write a function that reverses a string manually using loops.
+Constraints:
+● String length ≤ 1000
+Input:
+reverseString("hello")
+Expected Output:
+"olleh" -->
+<script>
+function reverse(string){
+    let empty="";
+    for(let i=string.length-1;i>0; i--){
+        empty+=string[i]
+    }
+    return empty;
+}
+console.log(reverse("deepika"));
+
+</script>
+<!-- Problem:
+Write a function isPalindrome(str) that checks if a given string is a palindrome.
+Constraints:
+● Ignore case
+● Do not use .reverse()
+Input:
+isPalindrome("Madam")
+Expected Output:
+true -->
+<script>
+ function isPalindrome(str){
+    let count=0;
+    let vowels="aeiouAEIOU";
+    for(let char of str){
+        if(vowels.includes(char))
+        count++
+    }
+return count;
+ }
+ console.log(isPalindrome("hii deepika"));
+ 
+</script>
+<!-- Problem:
+Write a function countVowels(str) that returns the number of vowels (a, e, i, o, u) in
+a string.
+Constraints:
+● Ignore case
+● String length ≤ 10^5
+Input:
+countVowels("hello world")
+Expected Output:
+3 -->
+<script>
+    function countVowels(str){
+ let count=0;
+    let vowels="aeiouAEIOU";
+    for(let char of str){
+        if(vowels.includes(char))
+        count++
+    }
+return count;
+ }
+ console.log(countVowels("hii deepika"));
+</script>
+<!-- Problem:
+Write a function areAnagrams(str1, str2) that checks if two strings are anagrams
+of each other.
+Constraints:
+● Ignore case
+● Only lowercase alphabets allowed
+● str1.length == str2.length
+Input:
+areAnagrams("listen", "silent")
+Expected Output:
+true -->
+<script>
+
+</script>
+
+<!-- Problem:
+Write a function that finds the maximum and minimum in an array.
+Constraints:
+● Array size ≤ 10^4
+● All elements are integers between -10000 to 10000
+Input:
+findMinMax([5, 1, 9, 2])
+Expected Output:
+{ min: 1, max: 9 } -->
+<script>
+
+</script>
+
+<!-- Problem:
+Write a function removeDuplicates(arr) that removes duplicate elements from the
+array and returns a new array.
+Constraints:
+● Do not use Set
+● Maintain the original order of elements
+Input:
+removeDuplicates([1, 2, 2, 3, 1])
+Expected Output:
+[1, 2, 3] -->
+<script>
+
+</script>
+
+<!-- Problem:
+Write a function rotateArray(arr, k) that rotates the array to the right by k steps.
+Constraints:
+● Array length ≤ 10^4
+● 0 <= k <= arr.length
+Input:
+rotateArray([1, 2, 3, 4, 5], 2)
+Expected Output:
+[4, 5, 1, 2, 3] -->
+<script>
+function rotateArray(arr, k){
+    
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

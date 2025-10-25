@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script>
+    // variables:let,var and const
+    let name="Gagan";
+    var age=6;
+    const country="india";
+    console.log(name,age,country);
+   </script> 
+   <!-- var: -->
+   <script>
+    var a=10;
+    var a=4;
+    a=30;
+    var b=12;
+    b=20;
+    var c=40;
+    c=23;
+    console.log(a+b-c);
+     var x;
+    console.log(x);//undefind
+     x=10;
+
+    // function:
+    function testVarlet(){
+        if (true){
+            var x = 30;
+            let y = 50;
+        }
+        //  console.log("x+y");
+        console.log("x:",x);
+        console.log("y:",y);
+    }
+    testVarlet();
+   </script>
+   <!-- let: -->
+    <script>
+let a1=20;
+let b1=30;
+console.log(a+b)
+    </script>
+   
+   <!-- const: -->
+    <script>
+        const person ={
+            name:"Gagan"
+        };
+        person.name ="Ghanvika";
+console.log(person.name);
+    </script>
+
+    <script>
+var a=100;
+function test(){
+    var a=200;
+    console.log("inside:",a)
+}
+test();
+console.log("outside",a)
+    </script>
+
+<!-- datatypes: -->
+<script>
+    let num= 10;
+    let copynum = num;
+    copynum =20;
+    console.log(num);
+
+    let obj = { name:"Navani"};
+    let copyobj = obj;
+    copyobj.name ="Nirmala";
+console.log(obj.name);
+
+let a4;
+let b4=null;
+
+console.log(a);
+console.log(b);
+</script>
+
+<!-- Functions: -->
+<script>
+    // 1.Add two numbers:
+
+    function addtwonumbers(l,m){
+        return l+m;
+    }
+console.log(addtwonumbers(10,6))
+</script>
+
+<script>
+    // 2.Convert celsius to fahrenheit:
+
+    function fahrenheit(celsius){
+        return (celsius*8/4)+8
+    }
+console.log(fahrenheit(2))
+</script>
+
+<script>
+    // 3.Get the length of a string:
+
+    function lengthofstr(str){
+        return str.length;
+    }
+console.log(lengthofstr("Welcome to my house"))
+</script>
+
+<script>
+    // 4.Multiply two numbers:
+
+    function multiply(x,y){
+        return x*y
+    }
+console.log(multiply(30,6))
+</script>
+
+<script>
+    // 5.check if a number is positive:
+
+    function ifnumber(num){
+        return num>0;
+    }
+console.log(ifnumber(26))
+console.log(ifnumber(-5))
+</script>
+
+<script>
+    // 6.Return the first element in an array:
+
+    function firstelement(arr){
+        return arr[0];
+    }
+console.log(firstelement([20,30,4]))
+</script>
+
+<script>
+    // 7.Check if a character is a vowel:
+
+    function isvowel(char){
+        return 'aeiouAEIOU'.includes(char.tolowercase());
+    }
+console.log(isvowel('aeio'));
+console.log(isvowel('cbd'));
+
+
+</script>
+
+
+
+
+
+
+
+</body>
+</html>

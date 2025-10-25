@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        /* nav{
+            background-color: black;
+            width: 400px;
+            height: 50px;
+             align-content: center;
+        }
+        ul{
+            display:flex;
+            justify-content: space-around;
+           
+           
+        }
+        ul li a{
+            color: white;
+            font-size: large;
+            list-style: none;
+            text-decoration: none;
+
+        }
+        .nav a{
+            display: block;
+            width: 100px;
+        } */
+ul{
+    display: flex;
+    background-color: black;
+    width: 250px;
+    height: 50px;
+    /* justify-content:space-around; */
+
+}
+a{
+    color: azure;
+    text-decoration: none;
+     
+}
+.name li{
+  list-style-type: none;  
+  align-content: center; 
+  margin-right: 10%; 
+}
+.sub{
+    display: none;
+    width: 100px;
+     margin-top: 33px; 
+    height: 80px;
+    background-color:black;
+    
+}
+.sub {
+     padding: 0%; 
+     margin-left: -15px;
+    
+}
+.sub li{
+    margin-top: 10%;
+}
+nav .name li:hover .sub{
+    display:block;
+}
+
+
+    </style>
+</head>
+<body>
+    <nav>
+    <ul class="name"> 
+    <li><a href="#">Home</a></li>
+   
+       <li><a href="#">Services <i class="fas fa-faset-down"></i></a>
+           <ul class="sub">
+        <li><a href="#">Design</a></li>
+        <li><a href="#">Development</a></li>
+        <li><a href="#">Sco</a></li>
+    </ul> 
+    </li>
+       <li><a href="#">Contact</a></li> 
+    </ul>
+   </nav>
+</body>
+</html>

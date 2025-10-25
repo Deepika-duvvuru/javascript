@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Object Model</title>
+</head>
+<body>
+    <h1 id="title">Gagan</h1>
+<p class="para">Ghanvika</p>
+<p class="para">Navani</p>
+<p class="para">Nirmala</p>
+<p class="para">Eswaramma</p>
+<p class="para">Krishnaiah</p>
+<button id="btn">Change the text</button>
+
+<script>
+    document.getElementById("btn").addEventListener("click", function(){
+   
+    document.getElementById("title").innerText="title changed!";
+    })  
+</script>
+</body>
+
+<script>
+    let paras=document.getElementsByClassName("para");
+    console.log(paras);
+    paras[0].style.color="blue";
+    paras[1].style.color="pink";
+    paras[2].style.color="green";
+    paras[3].style.color="gray";
+    paras[4].style.color="purpole";
+</script>
+
+<script>
+let allparas=document.getElementsByName("p");
+console.log(allparas);
+for(let i=0;i<allparas.legnth;i++){
+    allparas[i].style.fontWeight="bold";
+}
+</script>
+
+<script>
+    document.querySelector(".para").style.color="red";
+</script>
+
+<p class="text">Deepika</p>
+<p class="text">Sitha</p>
+
+<script>
+    let text=document.querySelectorAll(".text")
+    console.log(text);
+    text.forEach(el=>el.style.background="yellow");
+</script>
+
+
+</html>

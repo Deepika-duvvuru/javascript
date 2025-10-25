@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn" onclick="SayHello()">Deepika</button>
+    <script>
+        function  SayHello(){
+alert ("Hello from click event!")
+        }
+    </script>
+
+ <button id="btn" onclick="SayHello()">Gagan</button>
+    <img src="https://tse3.mm.bing.net/th/id/OIP.pbNk6ibGOCVdVRtN6W6wVAHaE8?pid=Api&P=0&h=180" ondblclick="ZoomIn()" alt="rose" width="100">
+    <script>
+        function SayHello(){
+            Document.Write("Hello from click event!")
+        }
+            function ZoomIn(){
+            document.write("Image is double clicked.Zoomin is triggered");
+        }
+       </script>
+      <button onmouseover="handledoubleclick()" onmouseout="handleout()">Ghanvika</button>
+     <script>
+     function handleDoubleclick(){
+    document.write("Button enter");
+  }
+</script>
+<button onmouseout="handleclick()"onmouseout="handleout()">Navani</button>
+<script>
+function handleclick(){
+    document.write("Button out");
+}
+</script>
+
+<div onmousedown="handleDown()"onmouseup="handleup()"></div>
+<!-- < style="width:100px";height:100px;background:blue">;
+</style> -->
+<script>
+    function handleDown(){
+        document.write("mouse button pressed!");
+    }
+    function handleup(){
+        document.write("mouse button Released!");
+    }
+</script>
+
+<!-- <script>
+    function disable Rightclick(){
+        document.write("Right-click is disable on this element");
+        return true;
+    } -->
+
+</script>
+
+
+
+
+</body>
+</html>

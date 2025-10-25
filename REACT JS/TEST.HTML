@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Task:
+    <!-- 1.Write a loop that prints numbers from 1 to 100, but for multiples of 3 print "React", 
+      for 5 print "JS", and for 3 & 5 print "ReactJS". -->
+      <script>
+        for(i=1;i<=100;i++){
+         if(i% 3==0 && i% 5==0){
+            console.log("Reactjs");
+         }else if(i % 3 == 0){
+            console.log("reactjs");
+          }else if(i % 5 == 0){
+            console.log("js");
+        }else{
+            console.log(i);
+            
+        }
+    }
+</script>
+
+    <!-- 2.Convert a function into an arrow function. -->
+
+    <script>
+        function mul(a,b){
+        return a*b;
+        }
+       console.log(mul(3,5));
+     const multiples=(a,b)=>a*b;
+     console.log(multiples(3,5));
+    </script>
+    <!-- 3.Use destructuring to extract values from an object.
+        Const mobile={
+                            name:”Motorola”,
+                            price:13000,
+                            memory:”8gb”
+                                    } -->
+<script>
+    const mobile={
+        name:"motorola",
+        price:13000,
+        memory:"8gb"
+    }
+    const {name,price,memory}=mobile
+    console.log(name);
+    console.log(price);
+    console.log(memory);
+    
+    
+    
+</script>
+
+
+    <!-- 4.Merge two arrays using the spread operator.
+             Const course=[‘HTML’,’CSS’,”BOOTSTRAP’,’JS’]
+             Const career=[‘FE developer’, ‘Full stack developer] -->
+<script>
+    const course=['html','css','bootstrap','js'];
+    const career=['FE developer','Full stack developer']
+    const mergedArray=[...course,...career]
+    console.log(mergedArray);
+    
+           
+</script>
+
+
+
+    <!-- 5.Add a button to the page that, when clicked, changes the background color of the page. -->
+
+<button id="change">change color </button>
+<script>
+    document.getElementById(change).addEventListener("click")
+</script>
+
+
+    <!-- 6.Create a simple counter that increases & decreases when buttons are clicked. -->
+
+
+
+
+    <!-- 7.Add an input field and log its value whenever the user types. -->
+
+
+
+
+    <!-- 8.Use destrucuring to extract values from an array [“html”,”css”,”js”,”React JS”] -->
+       <script>
+        const skills=['html','css','js','reactjs'];
+        const[frist,second,third,fourth]=skills
+        console.log(frist);
+        console.log(second);
+        console.log(third);
+        console.log(fourth);
+        
+        
+        
+        
+       </script>
+
+
+
+
+    <!-- 9.const users = [
+      { name: "Alice", age: 25 },
+      { name: "Bob", age: 30 },
+      { name: "Charlie", age: 35 }
+      ];
+     extract names from user object with map method. -->
+
+
+
+    <!-- 10.
+    const courses=["html","css","bootstrap","reactjs","java","python"];
+    filter course that contain letter 'a'.
+    11. Fetch an api and render response on browser -->
+
+
+
+
+</body>
+</html>

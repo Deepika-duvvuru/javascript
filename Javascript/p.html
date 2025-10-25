@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meal Finder</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background: #fafafa; color: #333; }
+
+    header {
+      background: #ff5722; color: #fff;
+      padding: 15px 20px; font-size: 22px; font-weight: bold;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    header button {
+      background: none; border: none; color: #fff; font-size: 24px;
+      cursor: pointer;
+    }
+
+    .search-section {
+      background: url("https://source.unsplash.com/1200x400/?food") center/cover no-repeat;
+      padding: 60px 20px; text-align: center; color: #fff;
+    }
+    .search-box {
+      background: #fff; border-radius: 25px;
+      display: flex; align-items: center;
+      max-width: 400px; margin: 0 auto; padding: 5px 15px;
+    }
+    .search-box input {
+      flex: 1; border: none; outline: none; font-size: 16px;
+      padding: 8px; border-radius: 25px;
+    }
+    .search-box button {
+      background: #ff5722; border: none; padding: 10px;
+      border-radius: 50%; color: #fff; cursor: pointer;
+    }
+
+    h2 { margin: 20px; text-align: center; }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px; padding: 20px;
+    }
+    .category {
+      background: #fff; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center; padding: 10px; transition: 0.3s;
+    }
+    .category:hover { transform: scale(1.05); }
+    .category img {
+      width: 100%; height: 100px; object-fit: cover; border-radius: 8px;
+    }
+    .category span {
+      display: block; margin-top: 8px; font-weight: bold; color: #ff5722;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      position: fixed; top: 0; right: -250px; width: 250px; height: 100%;
+      background: #fff; box-shadow: -3px 0 8px rgba(0,0,0,0.2);
+      transition: 0.3s; padding: 20px;
+    }
+    .sidebar.active { right: 0; }
+    .sidebar h3 { margin-bottom: 10px; }
+    .sidebar ul { list-style: none; }
+    .sidebar ul li {
+      padding: 8px 0; border-bottom: 1px solid #eee; cursor: pointer;
+    }
+    .sidebar ul li:hover { color: #ff5722; }
+
+    @media(max-width:768px){
+      .search-section { padding: 40px 10px; }
+      .search-box { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div>🍽 MEAL FINDER</div>
+    <button onclick="toggleMenu()">☰</button>
+  </header>
+
+  <!-- Search -->
+  <section class="search-section">
+    <h1>What are your favorite cuisines?</h1>
+    <p>Personalize your experience</p>
+    <div class="search-box">
+      <input type="text" id="search" placeholder="Search recipes here...">
+      <button onclick="searchFood()">🔍</button>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <h2>Categories</h2>
+  <div class="categories" id="categories">
+    <div class="category"><img src="https://source.unsplash.com/200x150/?beef"alt=""><span>Beef</span></div>
+    <div class="category"><img src="https://source.unsplash.com/200x150/?chicken"alt=""><span>Chicken</span></div>
+    <div class="category"><img src="https://source.unsplash.com/200x150/?dessert" alt=""><span>Dessert</span></div>
+    <div class="category"><img src="https://source.unsplash.com/200x150/?pasta" alt=""><span>Pasta</span></div>
+    <div class="category"><img src="https://source.unsplash.com/200x150/?seafood" alt=""><span>Seafood</span></div>
+    <div class="category"><img src="https://source.unsplash.com/200x150/?vegetarian" alt=""><span>Vegetarian</span></div>
+    <div class="category"><img src="https://source.unsplash.com/200x150/?breakfast" alt=""><span>Breakfast</span></div>
+    <div class="category"><img src="https://source.unsplash.com/200x150/?rice" alt=""><span>Rice</span></div>
+  </div>
+
+  <!-- Sidebar -->
+  <div class="sidebar" id="sidebar">
+    <h3>Categories</h3>
+    <ul>
+      <li>Beef</li>
+      <li>Chicken</li>
+      <li>Dessert</li>
+      <li>Pasta</li>
+      <li>Seafood</li>
+      <li>Vegetarian</li>
+      <li>Breakfast</li>
+      <li>Rice</li>
+    </ul>
+  </div>
+
+  <script>
+    // Sidebar toggle
+    function toggleMenu(){
+      document.getElementById("sidebar").classList.toggle("active");
+    }
+
+    // Simple search simulation
+    function searchFood(){
+      let query = document.getElementById("search").value.toLowerCase();
+      let categories = document.querySelectorAll(".category");
+      categories.forEach(cat => {
+        let name = cat.innerText.toLowerCase();
+        if(name.includes(query)){
+          cat.style.display = "block";
+        } else {
+          cat.style.display = "none";
+        }
+      });
+    }
+  </script>
+</body>
+</html>

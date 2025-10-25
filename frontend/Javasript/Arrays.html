@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays in javascript</title>
+</head>
+<body>
+   <script>
+    // Array literal style:simple and most common create an array
+let basket=["Fruits","Eggs","Snacks","Soaps"];
+console.log(basket);
+
+// Array Constructor style:
+
+let emp =new Array();
+console.log(emp);
+
+let em=new Array(5);
+console.log(em);
+
+let mp=new Array("red","blue","pink");
+console.log(mp);
+
+// Arrays negative index not possible:
+let baskets =["fruits","eggs","snacks","soaps"];
+console.log(baskets[-1]);
+
+// using loops:
+let baske=["fruits","eggs","snacks","soaps"];
+for (let i=0; i<baske.length;i++){
+    console.log(baske[i]);
+}
+
+// Array Methods:
+// *tostring:
+let bas=["fruits","eggs","snacks","soaps"];
+let results =bas.toString();
+console.log(results.at(2));
+
+// .at() or[index]:
+let base=["fruits","eggs","snacks","soaps"];
+let result=base.toString();
+console.log(result .at (2));
+
+// pop():
+let bask=["fruits","eggs","snacks","soaps"];
+let resulte=bask .toString();
+let b=bask.pop();
+
+// push("value"):
+let bak=["fruits","eggs","snacks","soaps"];
+let resul=bak .toString();
+let c=bak .push('vegitable');
+console.log(c);
+
+console.log(resul);
+
+// .shift:
+
+let a=[10,20,30,40,50];
+console.log(a);
+
+a .shift();
+
+console.log(a);
+
+// unshift('value'):
+let d=[10,20,30,40,50];
+console.log(d);
+
+d.unshift(90);
+console.log(d);
+
+d.unshift(90,100);
+console.log(d);
+
+// conct():
+let e=[1,2,3,4,5]
+console.log(e.concat(d));
+
+// slice(start,end):
+let g=[1,2,3,4,5]
+e=g.slice(1,3)
+console.log(e)
+
+// splice:
+let h=[90,100,20,30,50,600]
+console.log(h)
+
+console.log(h.splice(1,2,3,4,5));
+
+// update the items:
+let j=[90,100,20,30,40,50]
+console.log(j)
+
+console.log(j.splice(1,2,89,45));
+
+// to spliced (pas,del count,values):
+let x=[1,2,3,4,5]
+console.log(x)
+
+let num= x.tospliced(2,2);
+console.log(x);
+
+console.log(num);
+
+// sort:
+let ab=[90,122,134,150]
+ab.sort();
+console.log(ab);
+
+// index of(ele,start):
+
+let Flowers=[
+"sun flowers",
+"rose",
+"marigold",
+"tulipss",
+"rose"
+]
+console.log(Flowers);
+
+console.log(Flowers.indexof("rose"))
+
+console.log(Flowers.lastindexof("rose"))
+
+
+
+
+
+
+
+
+   </script> 
+ 
+</body>
+</html>

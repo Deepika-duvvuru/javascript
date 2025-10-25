@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <script>
+        while(true){
+        let num1=prompt("Enter First Number:")
+        let num2=prompt("Enter Second Number:")
+        let menu ="Choose operations:\n"
+        menu +="1. Addition:\n"
+        menu +="2. Subtraction:\n"
+        menu +="3. Multipication:\n"
+        menu +="4.Division:\n"
+        menu +="5.Modulus:\n"
+        menu +="6.Exit:\n"
+        let choice=prompt(menu);
+        if (choice =="1"){
+            alert(num1 + "+"+ num2 +"="+(num1+num2));
+        }else if(choice=="2"){
+            alert(num1+"+"+num2+"="+(num1+num2));
+        }else if(choice=="3"){
+            alert(num1+"+"+num2+"="+(num1+num2));
+        }else if(choice=="4"){
+        }
+         if (num2==0){
+            alert("Error! Division by zero is not allowed");
+         }else{
+            alert(num1+"/"+num2+"="+(num1/num2));
+         }  if (choice=="5"){
+            alert(num1+"%"+num2+"="+(num1%num2))
+         }else if (choice =="6"){
+            alert("Good Bye!");
+            break;
+         }else{
+            alert("Invalid choice");
+         }
+         let cont =prompt("Do you want to perform anthor operation?(Yes/No):");
+         if (cont!=="YES"){
+            alert("Thank You!");
+            break;
+         }
+         }
+        
+         
+
+
+
+        
+
+    </script>
+</body>
+</html>
